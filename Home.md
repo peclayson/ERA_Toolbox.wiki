@@ -12,3 +12,12 @@ The formulas implemented in the ERA Toolbox were developed by Dr. Scott Baldwin.
 
 Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. Psychophysiology, 52, 790-800. doi: 10.1111/psyp.12401
 
+##License
+
+Copyright (C) 2016 Peter E. Clayson
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program (gpl.txt). If not, see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
