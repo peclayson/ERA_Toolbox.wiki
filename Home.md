@@ -10,7 +10,7 @@ The ERA Toolbox provides information about the minimum number of trials needed f
 
 The formulas implemented in the ERA Toolbox were developed by Dr. Scott Baldwin. Information about the formulas can be found in the following [paper](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract):
 
-Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. Psychophysiology, 52, 790-800. doi: 10.1111/psyp.12401
+Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. _Psychophysiology_, _52_, 790-800. doi: 10.1111/psyp.12401
 
 ##License
 
