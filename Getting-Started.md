@@ -2,7 +2,7 @@
 
 ##Installation
 
-In order to download the ERA Toolbox, you can clone the github repository or download .zip file here.
+In order to download the ERA Toolbox, you can clone the github repository.
 
 The ERA Toolbox has three dependents: MatlabStan, CmdStan, and MatlabProcessManager. The wiki containing instructions for downloading these programs can be found [here](https://github.com/brian-lau/MatlabStan/wiki/Getting-Started). Be sure to follow each installation step in that Wiki closely. There are a lot of steps!
 
