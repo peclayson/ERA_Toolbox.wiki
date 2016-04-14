@@ -10,11 +10,13 @@ Instructions for downloading the toolbox can be found [[here|Getting Started]].
 
 ###Why another toolbox?
 
-Reliability is a property of scores (the data in hand), not of measures. This means that P3, error-related negativity (ERN), late positive potential (LPP), etc. (insert your favorite ERP component here) is not reliable in some "universal" sense. Since reliability is context dependent, demonstrating the reliability of LPP scores in undergraduates at UCLA does not mean LPP scores recorded from children at NYU will _automatically_ be reliable. Measurement reliability needs to be demonstrated on a population-by-population, study-by-study, component-by-component basis.
+Reliability is a property of scores (the data in hand), not a property of measures. This means that P3, error-related negativity (ERN), late positive potential (LPP), (insert your favorite ERP component here) is not reliable in some "universal" sense. Since reliability is context dependent, demonstrating the reliability of LPP scores in undergraduates at UCLA does not mean LPP scores recorded from children at NYU will _automatically_ be reliable. Measurement reliability needs to be demonstrated on a population-by-population, study-by-study, component-by-component basis.
 
-The purpose of the ERA toolbox is to facilitate the calculation of dependability estimates to characterize the data in hand. Psychometric studies have been useful in suggesting cutoffs and characterizing the overall reliability of ERP components, but those cutoffs have been used to infer measurement reliability in other studies in other contexts. Why infer reliability from trial counts instead of just measuring reliability directly? 
+The purpose of the ERA toolbox is to facilitate the calculation of dependability estimates to characterize observed ERP scores. ERP psychometric studies have been useful in suggesting cutoffs and characterizing the overall reliability of ERP components in those studies. When designing a study, that information can help guide decisions about, for example, the number of trials to present to a participant. However, if the observed data have more trials those recommended cutoffs, that does not mean that the data are necessarily reliable. ERP score reliability cannot be inferred from trial counts, despite that trial counts and reliability are certainly related.
 
-My hope is that the ERA toolbox will help researchers demonstrate the reliability of their data directly, so they don't rely on trial counts to infer reliability. Mismeasurement of ERPs leads to misunderstood phenomena and mistaken conclusions. Mismeasurement compromises validity. Improving measurement, by ensuring score reliability, improves our trust of inferences drawn from observed scores and the likelihood of our findings replicating. 
+My hope is that the ERA toolbox will help researchers demonstrate the reliability of their data directly, so they don't rely on trial counts to infer reliability. 
+
+Mismeasurement of ERPs leads to misunderstood phenomena and mistaken conclusions. Poor ERP score reliability from mismeasurement compromises validity. Improving ERP measurement, by ensuring score reliability, can improve our trust of the inferences drawn from observed scores and the likelihood of our findings replicating. 
 
 ##Citations
 
