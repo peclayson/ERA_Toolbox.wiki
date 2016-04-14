@@ -2,11 +2,13 @@
 
 For information about the formulas used in the toolbox can be found in the following [paper] (http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract). 
 
-> Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. _Psychophysiology_, _52_, 790-800. doi: 10.1111/psyp.12401
+Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. _Psychophysiology_, _52_, 790-800. doi: 10.1111/psyp.12401
+
 
 An excellent resource for understanding generalizability theory and dependability:
 
 Shavelson, R. J., & Webb, N. M. (1991). _Generalizability theory: A primer_. Thousand Oaks, CA: Sage.
+
 
 #Blogs
 
