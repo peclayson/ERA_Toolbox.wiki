@@ -14,13 +14,13 @@ Reliability is a property of scores (the data in hand), not a property of measur
 
 The purpose of the ERA toolbox is to facilitate the calculation of dependability estimates to characterize observed ERP scores. ERP psychometric studies have been useful in suggesting cutoffs and characterizing the overall reliability of ERP components in those studies. When designing a study, that information can help guide decisions about, for example, the number of trials to present to a participant. However, if the observed data have more trials those recommended cutoffs, that does not mean that the data are necessarily reliable. ERP score reliability cannot be inferred from trial counts, despite that trial counts and reliability are certainly related.
 
-My hope is that the ERA toolbox will help researchers demonstrate the reliability of their data directly, so they don't rely on trial counts to infer reliability. 
+My hope is that the ERA toolbox will make it easier to demonstrate the reliability of ERP scores on a study-by-study basis.
 
 Mismeasurement of ERPs leads to misunderstood phenomena and mistaken conclusions. Poor ERP score reliability from mismeasurement compromises validity. Improving ERP measurement, by ensuring score reliability, can improve our trust of the inferences drawn from observed scores and the likelihood of our findings replicating. 
 
 ##Citations
 
-The formulas implemented in the ERA Toolbox were developed by Dr. Scott Baldwin. Information about the formulas can be found in the following [paper](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract):
+The formulas implemented in the ERA Toolbox were developed by Scott A Baldwin. Information about the formulas can be found in the following [paper](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract):
 
 Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. _Psychophysiology_, _52_, 790-800. doi: 10.1111/psyp.12401
 
