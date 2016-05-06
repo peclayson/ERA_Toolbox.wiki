@@ -24,6 +24,11 @@ The formulas implemented in the ERA Toolbox were developed by Scott A Baldwin. I
 
 Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe. _Psychophysiology_, _52_, 790-800. doi: 10.1111/psyp.12401
 
+The toolbox can be cited using the following reference:
+
+Clayson, P. E. (2016). ERP Reliability Analysis Toolbox [Computer software]. Retrieved from https://github.com/peclayson/ERA_Toolbox. doi: 10.5281/zenodo.50591
+
+&nbsp; 
 
 ##License
 
