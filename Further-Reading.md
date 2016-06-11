@@ -12,8 +12,8 @@ Shavelson, R. J., & Webb, N. M. (1991). _Generalizability theory: A primer_. Tho
 
 #Blogs
 
-I really enjoy reading two different blogs that I check daily.
+I really enjoy reading two different blogs.
 
-The first is Andrew Gelman's [blog](http://www.andrewgelman.com). He is a guru of Bayesian statistics, and much of his blog is focused on applying a Bayesian understanding to science. He somewhat frequently brings up measurement issues.
+The first is Andrew Gelman's [blog](http://www.andrewgelman.com). He is a guru of Bayesian statistics, and much of his blog is focused on applying a Bayesian understanding to science. He somewhat frequently brings up measurement issues. I read this blog daily.
 
-I also enjoy reading [Data Colada](http://www.datacolada.org), which is maintained by Leif Nelson, Joe Simmons, and Uri Simonsohn. In their blog they discuss topics related to rigorous methodology and replication.
+I also enjoy reading [Data Colada](http://www.datacolada.org), which is maintained by Leif Nelson, Joe Simmons, and Uri Simonsohn. In their blog they discuss topics related to rigorous methodology and replication. 
