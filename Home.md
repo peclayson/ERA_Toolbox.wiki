@@ -26,7 +26,7 @@ Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). The dependability of ele
 
 The toolbox can be cited using the following reference:
 
-Clayson, P. E. (2016). ERP Reliability Analysis Toolbox [Computer software]. Retrieved from https://github.com/peclayson/ERA_Toolbox. doi: 10.5281/zenodo.50591
+Clayson, P. E., & Miller, G. A. (under review). ERP Reliability Analysis (ERA) Toolbox: An Open-Source Toolbox for Analyzing the Reliability of Event-Related Brain Potentials.
 
 &nbsp; 
 
