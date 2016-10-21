@@ -8,7 +8,7 @@ The ERA Toolbox has three dependents: MatlabStan, CmdStan, and MatlabProcessMana
 
 ##User Manual
 
-The ERA Toolbox contains a manual in the download that will walk you through how to use the toolbox.
+The ERA Toolbox contains a manual in the download that will walk you through how to use the toolbox. A detailed walkthrough of how to use the toolbox can also be found in [Clayson and Miller (in press)](http://www.sciencedirect.com/science/article/pii/S016787601630736X).
 
 
 
