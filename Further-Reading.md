@@ -1,11 +1,11 @@
-#ERP Score Reliability
+# ERP Score Reliability
 
 Gregory A. Miller and I recently published a paper that emphasizes the context-dependent nature of ERP score reliability and advocates for its re-examination on a study-by-study basis. Guidelines for measuring and reporting ERP score reliability are outlined in the following [(Clayson and Miller, 2017b)](https://authors.elsevier.com/a/1UKHPcAwkKNiT). 
 
 Clayson, P. E., & Miller, G. A. (2017b). [Psychometric considerations in the measurement of event-related brain potentials: Guidelines for measurement and reporting](https://authors.elsevier.com/a/1UKHPcAwkKNiT). _International Journal of Psychophysiology_, _111_, 57-67. doi: 10.1016/j.ijpsycho.2016.09.005
 
 
-#Generalizability Theory
+# Generalizability Theory
 
 [Clayson and Miller (2017a)](https://authors.elsevier.com/a/1UKHP_3qIh22OG) contains an extensive discussion of generalizability theory and its application to ERP research. The paper also describes the advantages of generalizability theory over classical test theory for ERP research.
 
@@ -19,7 +19,7 @@ An excellent resource for understanding generalizability theory and dependabilit
 
 Shavelson, R. J., & Webb, N. M. (1991). [_Generalizability theory: A primer_](https://www.amazon.com/Generalizability-Theory-Measurement-Methods-Science/dp/0803937458/ref=sr_1_1?ie=UTF8&qid=1477080420&sr=8-1&keywords=generalizability+theory+a+primer). Thousand Oaks, CA: Sage.
 
-#Blogs
+# Blogs
 
 I enjoy reading two different blogs.
 
