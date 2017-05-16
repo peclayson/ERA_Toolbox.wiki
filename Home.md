@@ -1,6 +1,6 @@
-#ERA Toolbox Wiki
+# ERA Toolbox Wiki
 
-##Description
+## Description
 
 The ERP Reliability Analysis (ERA) Toolbox is an open-source Matlab program that uses generalizability (G) theory to evaluate the reliability of ERP data. The purpose of the toolbox is to characterize the dependability (G-theory analog of reliability) of ERP scores to facilitate their calculation on a study-by-study basis and increase the reporting of these estimates. 
 
@@ -8,7 +8,7 @@ The ERA Toolbox provides information about the minimum number of trials needed f
 
 Instructions for downloading the toolbox can be found [[here|Getting Started]].
 
-###Why another toolbox?
+### Why another toolbox?
 
 Reliability is a property of scores (the data in hand), not a property of measures. This means that P3, error-related negativity (ERN), late positive potential (LPP), (insert your favorite ERP component here) is not reliable in some "universal" sense [(Clayson and Miller, 2017b)](https://authors.elsevier.com/a/1UKHPcAwkKNiT). Since reliability is context dependent, demonstrating the reliability of LPP scores in undergraduates at UCLA does not mean LPP scores recorded from children in New York can be assumed to be reliable. Measurement reliability needs to be demonstrated on a population-by-population, study-by-study, component-by-component basis.
 
@@ -18,7 +18,7 @@ My hope is that the ERA Toolbox will make it easier to demonstrate the reliabili
 
 Mismeasurement of ERPs leads to misunderstood phenomena and mistaken conclusions. Poor ERP score reliability from mismeasurement compromises validity. Improving ERP measurement, by ensuring score reliability, can improve our trust of the inferences drawn from observed scores and the likelihood of our findings replicating. 
 
-##Citations
+## Citations
 
 The formulas implemented in the ERA Toolbox were developed by Scott A Baldwin. Information about the formulas can be found in [Baldwin, Larson, and Clayson (2015)](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract) and [Clayson and Miller (2017a)](https://authors.elsevier.com/a/1UKHP_3qIh22OG). The ERA Toolbox can be cited using the Clayson and Miller [paper](https://authors.elsevier.com/a/1UKHP_3qIh22OG).
 
@@ -28,7 +28,7 @@ Clayson, P. E., & Miller, G. A. (2017a). ERP Reliability Analysis (ERA) Toolbox:
 
 &nbsp; 
 
-##License
+## License
 
 Copyright (C) 2016-2017 Peter E. Clayson
 
