@@ -1,19 +1,19 @@
 # ERP Score Reliability
 
-Gregory A. Miller and I recently published a paper that emphasizes the context-dependent nature of ERP score reliability and advocates for its re-examination on a study-by-study basis. Guidelines for measuring and reporting ERP score reliability are outlined in the following [(Clayson and Miller, 2017b)](https://authors.elsevier.com/a/1UKHPcAwkKNiT). 
+Gregory A. Miller and I recently published a paper that emphasizes the context-dependent nature of ERP score reliability and advocates for its re-examination on a study-by-study basis. Guidelines for measuring and reporting ERP score reliability are outlined in the following [(Clayson and Miller, 2017b)](http://www.sciencedirect.com/science/article/pii/S0167876016306973). 
 
-Clayson, P. E., & Miller, G. A. (2017b). [Psychometric considerations in the measurement of event-related brain potentials: Guidelines for measurement and reporting](https://authors.elsevier.com/a/1UKHPcAwkKNiT). _International Journal of Psychophysiology_, _111_, 57-67. doi: 10.1016/j.ijpsycho.2016.09.005
+Clayson, P. E., & Miller, G. A. (2017b). [Psychometric considerations in the measurement of event-related brain potentials: Guidelines for measurement and reporting](http://www.sciencedirect.com/science/article/pii/S0167876016306973). _International Journal of Psychophysiology_, _111_, 57-67. doi: 10.1016/j.ijpsycho.2016.09.005
 
 
 # Generalizability Theory
 
-[Clayson and Miller (2017a)](https://authors.elsevier.com/a/1UKHP_3qIh22OG) contains an extensive discussion of generalizability theory and its application to ERP research. The paper also describes the advantages of generalizability theory over classical test theory for ERP research.
+[Clayson and Miller (2017a)](http://www.sciencedirect.com/science/article/pii/S016787601630736X) contains an extensive discussion of generalizability theory and its application to ERP research. The paper also describes the advantages of generalizability theory over classical test theory for ERP research.
 
-More information about the formulas used in the toolbox can be found in [Baldwin, Larson and Clayson (2015)](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract) and [Clayson and Miller (2017a)](https://authors.elsevier.com/a/1UKHP_3qIh22OG). [Clayson and Miller (2017a)](https://authors.elsevier.com/a/1UKHP_3qIh22OG) also contains detailed information on how to interpret the outputs of the ERA Toolbox.
+More information about the formulas used in the toolbox can be found in [Baldwin, Larson and Clayson (2015)](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract) and [Clayson and Miller (2017a)](http://www.sciencedirect.com/science/article/pii/S016787601630736X). [Clayson and Miller (2017a)](http://www.sciencedirect.com/science/article/pii/S016787601630736X) also contains detailed information on how to interpret the outputs of the ERA Toolbox.
 
 Baldwin, S. A., Larson, M. J., & Clayson, P. E. (2015). [The dependability of electrophysiological measurements of performance monitoring in a clinical sample: A generalizability and decision analysis of the ERN and Pe](http://onlinelibrary.wiley.com/doi/10.1111/psyp.12401/abstract). _Psychophysiology_, _52_, 790-800. doi: 10.1111/psyp.12401
 
-Clayson, P. E., & Miller, G. A. (2017a). [ERP Reliability Analysis (ERA) Toolbox: An open-source toolbox for analyzing the reliability of event-related brain potentials](https://authors.elsevier.com/a/1UKHP_3qIh22OG). _International Journal of Psychophysiology_, _111_, 68-79. doi: 10.1016/j.ijpsycho.2016.10.012
+Clayson, P. E., & Miller, G. A. (2017a). [ERP Reliability Analysis (ERA) Toolbox: An open-source toolbox for analyzing the reliability of event-related brain potentials](http://www.sciencedirect.com/science/article/pii/S016787601630736X). _International Journal of Psychophysiology_, _111_, 68-79. doi: 10.1016/j.ijpsycho.2016.10.012
 
 An excellent resource for understanding generalizability theory and dependability:
 
