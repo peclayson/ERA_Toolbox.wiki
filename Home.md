@@ -14,7 +14,7 @@ Reliability is a property of scores (the data in hand), not a property of measur
 
 The purpose of the ERA toolbox is to facilitate the calculation of dependability estimates to characterize observed ERP scores. ERP psychometric studies have been useful in suggesting cutoffs and characterizing the overall reliability of ERP components in those studies. When designing a study, that information can help guide decisions about, for example, the number of trials to present to a participant. However, if the observed data have more trials those recommended cutoffs, that does not mean that the data are necessarily reliable [(Clayson and Miller, 2017b)](http://www.sciencedirect.com/science/article/pii/S0167876016306973). ERP score reliability cannot be inferred from trial counts.
 
-My hope is that the ERA Toolbox will make it easier to demonstrate the reliability of ERP scores on a study-by-study basis.  The capability of the toolbox has recently been extended by including estimates of test-retest reliability ([Clayson, Carbine, Baldwin, Olsen, & Larson, 2020](https://psyarxiv.com/kcven/); see also [Carbine, Clayson, Baldwin, LeCheminant, & Larson, 2020](https://psyarxiv.com/zuc8g/), for a more applied approach) and estimates of subject-level reliability ([Clayson, Brush, & Hajcak 2020](https://psyarxiv.com/ja6bw/)). 
+My hope is that the ERA Toolbox will make it easier to demonstrate the reliability of ERP scores on a study-by-study basis.  The capability of the toolbox has recently been extended by including estimates of test-retest reliability ([Clayson, Carbine, Baldwin, Olsen, & Larson, 2021](https://www.sciencedirect.com/science/article/pii/S0167876021000064); see also [Carbine, Clayson, Baldwin, LeCheminant, & Larson, 2021](https://www.sciencedirect.com/science/article/pii/S0167876021000738), for a more applied approach), of difference scores ([Clayson, Baldwin, & Larson, 2021](https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.13762)) and estimates of subject-level reliability ([Clayson, Brush, & Hajcak 2020](https://www.sciencedirect.com/science/article/pii/S0167876021001501)). 
 
 Mismeasurement of ERPs leads to misunderstood phenomena and mistaken conclusions. Poor ERP score reliability from mismeasurement compromises validity. Improving ERP measurement, by ensuring score reliability, can improve our trust of the inferences drawn from observed scores and the likelihood of our findings replicating. 
 
@@ -30,7 +30,7 @@ Clayson, P. E., & Miller, G. A. (2017a). ERP Reliability Analysis (ERA) Toolbox:
 
 ## License
 
-Copyright (C) 2016-2018 Peter E. Clayson
+Copyright (C) 2016-2021 Peter E. Clayson
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
 
