@@ -21,11 +21,3 @@ Clayson, P. E., & Miller, G. A. (2017a). [ERP Reliability Analysis (ERA) Toolbox
 An excellent resource for understanding generalizability theory and dependability:
 
 Shavelson, R. J., & Webb, N. M. (1991). [_Generalizability theory: A primer_](https://www.amazon.com/Generalizability-Theory-Measurement-Methods-Science/dp/0803937458/ref=sr_1_1?ie=UTF8&qid=1477080420&sr=8-1&keywords=generalizability+theory+a+primer). Thousand Oaks, CA: Sage.
-
-# Blogs
-
-I enjoy reading two different blogs.
-
-The first is Andrew Gelman's [blog](http://www.andrewgelman.com). He is a guru of Bayesian statistics, and much of his blog is focused on applying a Bayesian understanding to science. He somewhat frequently brings up measurement issues. I read this blog daily.
-
-I also enjoy reading [Data Colada](http://www.datacolada.org), which is maintained by Leif Nelson, Joe Simmons, and Uri Simonsohn. In their blog they discuss topics related to rigorous methodology and replication. 
